@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantillas</title>
+</head>
+<body>
+    <h1>Mi Primer Plantilla desde Flask y Jinja2</h1>
+    <ol>
+        {% for amigo in amigos %}
+         <li>{{amigo}}</li>
+        {% endfor %} 
+    </ol>
+    <h2>Creado por {{nombrre}}</h2>
+    <h3>La edad es: {{edad}}</h3>
+    <h3>El hobby es: {{hobby}}</h3>
+    <h3>La comida es: {{comida}}</h3>
+</body>
+</html>
